@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-13T22:40:11.032Z",
+  "builtAt": "2026-12-16T10:40:31.079Z",
   "game": "vote",
-  "api": "https://sigma-winter-heroes.cookieksu12.chatgpt.site",
+  "api": "https://functions.yandexcloud.net/d4ef690e2qkj2tn8kico",
   "source": "sigma-winter-heroes",
   "sourceVersion": "winter-2026-approved-12-v4"
 }
